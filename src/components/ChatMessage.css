@@ -1,0 +1,135 @@
+.message {
+  display: flex;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.assistant {
+  justify-content: flex-start;
+}
+
+.message-content {
+  max-width: 70%;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  word-wrap: break-word;
+}
+
+.message.user .message-content {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message.assistant .message-content {
+  background: #f5f5f5;
+  color: #333;
+  border-bottom-left-radius: 4px;
+}
+
+.message-text {
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.recommendation-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  border: 2px solid #667eea;
+}
+
+.recommendation-box h4 {
+  margin-bottom: 0.75rem;
+  color: #667eea;
+  font-size: 0.9rem;
+}
+
+.recommended-pokemon {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #764ba2;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 6px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.pokemon-sprite {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+}
+
+.matchup-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.matchup-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.effectiveness {
+  font-weight: bold;
+}
+
+.effectiveness.super-effective {
+  color: #4caf50;
+}
+
+.effectiveness.not-effective {
+  color: #f44336;
+}
+
+.effectiveness.neutral {
+  color: #666;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status.advantage {
+  background: #4caf50;
+  color: white;
+}
+
+.status.disadvantage {
+  background: #f44336;
+  color: white;
+}
+
+.status.neutral {
+  background: #ff9800;
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
